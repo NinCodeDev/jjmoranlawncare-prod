@@ -3,7 +3,7 @@
   [ngStyle]="
     bottomBorder
       ? {
-          'border-bottom': '1rem solid white'
+          'margin-bottom': '25px'
         }
       : {}
   "
@@ -32,25 +32,14 @@
         <button
           *ngIf="botBtnTxt !== ''"
           class="simple-btn"
-          (click)="openInNewTab()"
+          (click)="onClickCard()"
         >
           {{ botBtnTxt }}
         </button>
-        <div class="nav-controls">
-          <button class="nav-btn" (click)="nextArtist()">
-            <span
-              class="material-symbols-outlined"
-              style="transform: rotate(180deg)"
-              >play_arrow</span
-            >
-          </button>
-          <button class="nav-btn" (click)="nextArtist()">
-            <span class="material-symbols-outlined">play_arrow</span>
-          </button>
-        </div>
       </div>
     </div>
   </div>
+  <!-- 
   <div *ngIf="reversed" class="content-wrapper">
     <div class="main-content">
       <div class="artist-photo-wrapper">
@@ -75,23 +64,11 @@
         <button
           *ngIf="botBtnTxt !== ''"
           class="simple-btn"
-          (click)="openInNewTab()"
+          (click)="onClickCard()"
         >
           {{ botBtnTxt }}
         </button>
-        <div class="nav-controls">
-          <button class="nav-btn" (click)="nextArtist()">
-            <span
-              class="material-symbols-outlined"
-              style="transform: rotate(180deg)"
-              >play_arrow</span
-            >
-          </button>
-          <button class="nav-btn" (click)="nextArtist()">
-            <span class="material-symbols-outlined">play_arrow</span>
-          </button>
-        </div>
       </div>
     </div>
-  </div>
+  </div> -->
 </div>

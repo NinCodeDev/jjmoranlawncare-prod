@@ -19,6 +19,7 @@ import { GalleryModule } from 'ng-gallery';
 import { GalleryComponent } from '../../shared/gallery/gallery.component';
 import { CardComponent } from '../../shared/card/card.component';
 import { ActivatedRoute } from '@angular/router';
+import { InfoBannerComponent } from '../../shared/info-banner/info-banner.component';
 
 @Component({
   selector: 'app-home',
@@ -31,6 +32,7 @@ import { ActivatedRoute } from '@angular/router';
     GalleryModule,
     LightboxModule,
     GalleryComponent,
+    InfoBannerComponent,
   ],
   templateUrl: './home.component.html',
   styleUrl: './home.component.scss',
@@ -82,26 +84,26 @@ export class HomeComponent
 
   fallspring = {
     Cleanup: 'assets/images/gallery/cleanup2.jpg',
-    image2: 'assets/images/gallery/cleanup3.jpg',
-    image3: 'assets/images/gallery/cleanup1.jpg',
+    // image2: 'assets/images/gallery/cleanup3.jpg',
+    // image3: 'assets/images/gallery/cleanup1.jpg',
   };
   lawn = {
     Lawn: 'assets/images/gallery/lawn3.jpg',
-    image2: 'assets/images/gallery/lawn1.jpg',
-    image3: 'assets/images/gallery/lawn2.jpg',
-    image4: 'assets/images/gallery/lawn4.jpg',
+    // image2: 'assets/images/gallery/lawn1.jpg',
+    // image3: 'assets/images/gallery/lawn2.jpg',
+    // image4: 'assets/images/gallery/lawn4.jpg',
   };
   mulch = {
     Mulching: 'assets/images/gallery/mulch2.jpg',
-    image2: 'assets/images/gallery/mulch3.jpg',
-    image4: 'assets/images/gallery/edge3.jpg',
+    // image2: 'assets/images/gallery/mulch3.jpg',
+    // image4: 'assets/images/gallery/edge3.jpg',
   };
 
   edge = {
     Trimming: 'assets/images/gallery/trimming1.jpg',
-    image2: 'assets/images/gallery/edge1.jpg',
-    image3: 'assets/images/gallery/edge2.jpg',
-    image5: 'assets/images/gallery/edge5.jpg',
+    // image2: 'assets/images/gallery/edge1.jpg',
+    // image3: 'assets/images/gallery/edge2.jpg',
+    // image5: 'assets/images/gallery/edge5.jpg',
   };
   links = [
     'https://open.spotify.com/artist/7hKEIXWtAS2LHVE8FK4kQx?si=ESFPpWP2SaabzxuHhvLohQ&nd=1&dlsi=24bcf01e3365485a',

@@ -6,33 +6,34 @@
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+    <!-- SEO Meta -->
     <meta
       name="description"
-      content="jjmoranlawncare offers professional photography services in Richmond, VA — specializing in portraits, events, and creative shoots. Book your session today!"
+      content="J & J Moran Lawn Care provides professional lawn care services in Williamsburg, VA — including mowing, mulching, tree cutting, yard clean up, and more. Reliable service at affordable rates."
     />
     <meta
       name="keywords"
-      content="photographer Richmond VA, portrait photography, event photography, Richmond photography, jjmoranlawncare, local photographer, Richmond photo studio"
+      content="lawn care Williamsburg VA, mowing, mulching, tree cutting, yard clean up, landscaping Williamsburg VA, lawn maintenance, J & J Moran Lawn Care"
     />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://www.jjmoranlawncare.com/" />
+    <link rel="canonical" href="https://www.jandjmoranlawncare.com/" />
 
     <!-- Open Graph for Social Sharing (Facebook/Instagram) -->
     <meta
       property="og:title"
-      content="J & J Moran | Lawn Care in Hampton Roads, VA"
+      content="J & J Moran | Lawn Care in Williamsburg, VA"
     />
     <meta
       property="og:description"
-      content="Creative and professional photography services in Richmond, VA. Portraits, events, and more."
+      content="Professional lawn care services in Williamsburg, VA. Mowing, mulching, tree cutting, yard clean up, and more."
     />
-    <!-- TODO: Fix link to website -->
-    <meta property="og:url" content="https://www.jjmoranlawncare.com/" />
+    <meta property="og:url" content="https://www.jandjmoranlawncare.com/" />
     <meta
       property="og:image"
-      content="https://www.jjmoranlawncare.com/assets/portfolio-cover.jpg"
+      content="https://www.jandjmoranlawncare.com/assets/lawncare-cover.jpg"
     />
     <meta property="og:type" content="website" />
+
     <!-- Favicon -->
     <link rel="icon" href="assets/favicon.ico" />
 
@@ -70,14 +71,27 @@
     <app-root></app-root>
   </body>
 </html>
+
+<!-- Structured Data for SEO -->
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Photographer",
-    "name": "jjmoranlawncare",
-    "image": "https://www.jjmoranlawncare.com/assets/picture.jpg",
-    "telephone": "+1-757-555-5555",
-    "url": "https://www.jjmoranlawncare.com",
-    "openingHours": "Tu-Sa 09:30-19:00"
+    "@type": "LawnCareService",
+    "name": "J & J Moran Lawn Care",
+    "image": "https://www.jandjmoranlawncare.com/assets/lawncare-cover.jpg",
+    "telephone": "+1-757-977-9666",
+    "url": "https://www.jandjmoranlawncare.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Williamsburg",
+      "addressRegion": "VA",
+      "addressCountry": "US"
+    },
+    "description": "Professional lawn care services including mowing, mulching, tree cutting, and yard clean up in Williamsburg, VA.",
+    "openingHours": "Mo-Sa 08:00-18:00",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Williamsburg, VA"
+    }
   }
 </script>

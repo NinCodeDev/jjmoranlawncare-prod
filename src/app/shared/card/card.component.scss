@@ -11,6 +11,7 @@
   width:100%;
   min-height: 150px;
   max-height: 150px;
+  border-radius: 8px;
 
 }
 /* Main content uses flex to align side-by-side */
@@ -180,19 +181,26 @@
 .artist-photo-wrapper {
   position: relative;
   flex: 1;
-  min-height: 300px;
+  min-height: 300px;  width: 100%;
+  max-width: 500px; // or whatever max width you want
+  margin: 0 auto;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .artist-photo {
-  position: relative;
   width: 100%;
-  height: 100%;  object-fit: cover; /* make it fill without distortion */
-
-  overflow: hidden;
-
-
+  min-height:300px;
+  max-height:400px;
+  height: 100%;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
   &.slide-left img {
     animation: slideLeft 0.5s ease;

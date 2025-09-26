@@ -1,10 +1,11 @@
 import { AfterViewInit, Component } from '@angular/core';
 import { GalleryListComponent } from '../../shared/gallery-list/gallery-list.component';
 import { ActivatedRoute } from '@angular/router';
+import { InfoBannerComponent } from '../../shared/info-banner/info-banner.component';
 
 @Component({
   selector: 'app-artists',
-  imports: [GalleryListComponent],
+  imports: [GalleryListComponent, InfoBannerComponent],
   templateUrl: './artists.component.html',
   styleUrl: './artists.component.scss',
 })

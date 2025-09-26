@@ -1,36 +1,27 @@
-<div #scrollMe>
-  <div class="main-container">
-    <div
-      class="mt-6"
-      style="
-        border-bottom: 15px solid white;
-        height: 200px; /* set a height so vertical centering works */
-        background-color: var(--primary-color);
-        background-image: url('assets/images/headers/header.png');
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        white-space: nowrap;
-        text-align: center;
-      "
-    >
+<div #scrollMe class="main-container">
+  <div class="banner-wrapper">
+    <div class="banner-header">
       <div class="col-md-8 col-12">
         <span class="responsive-title"> J & J Moran Lawn Care </span>
       </div>
     </div>
-
+  </div>
+  <div>
+    <app-info-banner
+      phoneNumber="+17579779666"
+      displayText="Call (757) 977-9666 for free estimates!"
+    ></app-info-banner>
     <div
       class="d-flex text-center justify-content-center align-items-center"
-      style="background-color: var(--green); padding: 1.5em"
+      style="
+        background-color: var(--green);
+        padding: 1.5em;
+        border-radius: 0.5rem;
+      "
     >
       <h1
         id="Lawn"
         style="
-          border-top: 1px solid black;
-          border-bottom: 1px solid black;
           width: 50%;
           padding: 0.01em;
           border-radius: 5px;
@@ -51,13 +42,15 @@
 
     <div
       class="d-flex text-center justify-content-center align-items-center"
-      style="background-color: var(--brown); padding: 1.5em"
+      style="
+        background-color: var(--brown);
+        padding: 1.5em;
+        border-radius: 0.5rem;
+      "
     >
       <h1
         id="Mulching"
         style="
-          border-top: 1px solid black;
-          border-bottom: 1px solid black;
           width: 50%;
           padding: 0.01em;
           border-radius: 5px;
@@ -78,13 +71,15 @@
 
     <div
       class="d-flex text-center justify-content-center align-items-center"
-      style="background-color: var(--yellow); padding: 1.5em"
+      style="
+        background-color: var(--yellow);
+        padding: 1.5em;
+        border-radius: 0.5rem;
+      "
     >
       <h1
         id="Cleanup"
         style="
-          border-top: 1px solid black;
-          border-bottom: 1px solid black;
           width: 50%;
           padding: 0.01em;
           border-radius: 5px;

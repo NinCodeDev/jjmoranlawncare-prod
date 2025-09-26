@@ -1,43 +1,32 @@
-<div #scrollMe>
-  <div
-    class="mt-6"
-    style="
-      border-bottom: 15px solid white;
-      height: 200px; /* set a height so vertical centering works */
-      background-color: var(--primary-color);
-      background-image: url('assets/images/headers/header.png');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      display: flex;
-      justify-content: center; /* horizontal center */
-      align-items: center; /* vertical center */
-      white-space: nowrap;
-      text-align: center;
-    "
-  >
-    <div class="col-md-8 col-12">
-      <span class="responsive-title"> J & J Moran Lawn Care </span>
+<div #scrollMe class="main-container">
+  <div class="banner-wrapper">
+    <div class="banner-header">
+      <div class="col-md-8 col-12">
+        <span class="responsive-title"> J & J Moran Lawn Care </span>
+      </div>
     </div>
   </div>
-
+  <app-info-banner
+    phoneNumber="+17579779666"
+    displayText="Call (757) 977-9666 for free estimates!"
+  ></app-info-banner>
   <app-card
     [bottomBorder]="true"
     [scrollText]="'Services'"
     [images]="lawn"
-    type="Weekly Lawn Care"
-    [cardDisplayText]="'Weekly Lawn Care'"
+    type="Lawn Care"
+    [cardDisplayText]="'Lawn Care'"
     [cardColor]="'green-bg'"
     routeTo="gallery"
-    topBtnTxt="View Services"
+    topBtnTxt="Services"
     topBtnRoute="services"
+    botBtnTxt="Gallery"
     [links]="links"
     routingButtonTxt="View Gallery"
   >
   </app-card>
 
   <app-card
-    [reversed]="true"
     [bottomBorder]="true"
     [scrollText]="'Services'"
     [cardDisplayText]="'Mulch Maintenance'"
@@ -45,10 +34,11 @@
     type="Mulching"
     [cardColor]="'brown-bg'"
     routeTo="gallery"
-    topBtnTxt="View Services"
+    topBtnTxt="Services"
     topBtnRoute="services"
     [links]="links"
     routingButtonTxt="View Gallery"
+    botBtnTxt="Gallery"
   >
   </app-card>
   <app-card
@@ -59,10 +49,11 @@
     type="Clean up"
     [cardColor]="'yellow-bg'"
     routeTo="gallery"
-    topBtnTxt="View Services"
+    topBtnTxt="Services"
     topBtnRoute="services"
     [links]="links"
     routingButtonTxt="View Gallery"
+    botBtnTxt="Gallery"
   >
   </app-card>
   <!-- <div
@@ -93,12 +84,14 @@
     </app-card> -->
   <div
     class="d-flex text-center justify-content-center align-items-center mb-4"
-    style="background-color: var(--green); padding: 1.5em"
+    style="
+      background-color: var(--green);
+      padding: 1.5em;
+      border-radius: 0.5rem;
+    "
   >
     <h1
       style="
-        border-top: 1px solid black;
-        border-bottom: 1px solid black;
         width: 50%;
         padding: 0.01em;
         border-radius: 5px;
@@ -120,5 +113,6 @@
     allowfullscreen=""
     loading="lazy"
     referrerpolicy="no-referrer-when-downgrade"
+    style="border-radius: 0.5rem"
   ></iframe>
 </div>

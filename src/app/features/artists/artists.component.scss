@@ -9,7 +9,6 @@
   }
 }
 .main-container {
-  max-width: 1400px;
   margin: 0 auto;
   width: 100%;
   overflow-x: hidden;
@@ -32,17 +31,17 @@
   }
 }
 
-@media (max-width: 800px) {
-  .gallery-grid {
-    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
-    /* make images bigger on large screens */
-  }
-}
+// @media (max-width: 800px) {
+//   .gallery-grid {
+//     grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+//     /* make images bigger on large screens */
+//   }
+// }
 
 
-@media (min-width: 1200px) {
+@media (max-width: 910px) {
   .gallery-grid {
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-template-columns: repeat(2, minmax(300px, 1fr));
     /* make images bigger on large screens */
   }
 }

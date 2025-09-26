@@ -18,22 +18,22 @@ export class AppComponent implements OnInit {
     this.meta.updateTag({
       name: 'description',
       content:
-        'J & J Moran Lawn Care provides reliable and professional lawn care services in Hampton Roads, VA — including mowing, trimming, edging, and more to keep your yard looking its best.',
+        'J & J Moran Lawn Care provides reliable and professional lawn care services in Williamsburg, VA — including mowing, trimming, edging, and more to keep your yard looking its best.',
     });
     this.meta.updateTag({
       name: 'keywords',
       content:
-        'lawn care Hampton Roads VA, grass cutting, yard maintenance, mowing service, edging, trimming, local lawn service, J & J Moran Lawn Care',
+        'lawn care Williamsburg VA, grass cutting, yard maintenance, mowing service, edging, trimming, local lawn service, J & J Moran Lawn Care',
     });
     this.meta.updateTag({ name: 'robots', content: 'index, follow' });
     this.meta.updateTag({
       property: 'og:title',
-      content: 'J & J Moran | Lawn Care in Hampton Roads, VA',
+      content: 'J & J Moran | Lawn Care in Williamsburg, VA',
     });
     this.meta.updateTag({
       property: 'og:description',
       content:
-        'Reliable lawn care services in Hampton Roads, VA — mowing, trimming, edging, and more.',
+        'Reliable lawn care services in Williamsburg, VA — mowing, trimming, edging, and more.',
     });
     this.meta.updateTag({
       property: 'og:url',

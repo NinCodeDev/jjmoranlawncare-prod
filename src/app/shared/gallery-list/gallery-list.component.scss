@@ -4,7 +4,6 @@
   overflow-x: hidden;
   align-items: flex-start;
   flex-wrap: wrap;
-  width: 100%;
   box-sizing: border-box;
 }
 
@@ -26,6 +25,11 @@
   .thumbnail-gal {
     max-height: 350px !important;
     max-width: 70vw;
+  }
+}
+@media (min-width: 910px) {
+  .thumbnail-gal {
+    max-width: 48% !important;
   }
 }
 
